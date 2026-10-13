@@ -10,9 +10,10 @@ This file documents intentional divergences from upstream.
 
 | ID | File or path | Change type | Rationale | Sync considerations |
 | --- | --- | --- | --- | --- |
-| P001 | `skills\productivity\grilling\SKILL.md` | Modified | Use `vscode.askQuestions` for round formatting | Check if upstream comes with a better UI |
-| P002 | several files | Modified | Replace "leading word" by "high-signal word" | Check if upstream comes with a better wording |
-| P003 | `.github/workflows/release.yml` | Modified | Skip release workflow on forks | Check if upstream adds fork guards |
+| P001 | `skills\productivity\grilling\SKILL.md` | Modified | Use `vscode.askQuestions` for round formatting | Upstream comes with a better UI |
+| P002 | several files | Modified | Replace "leading word" by "high-signal word" | Upstream comes with a better wording |
+| P003 | `.github/workflows/release.yml` | Modified | Skip release workflow on forks | Upstream adds fork guards |
+| P004 | several files | Modified | Shorten skill descriptions | Upstream modifies descriptions |
 
 ## Patch details
 
@@ -45,6 +46,16 @@ This file documents intentional divergences from upstream.
 - **Sync checks:**
   - Check if upstream adds fork guards to the release workflow.
 - **Introduced after commit:** `4203dcfc3ebc01f9dff522bad78b6099d2bfba4b`
+
+### P004: Shorten skill descriptions
+
+- **Files:** `skills/engineering/code-review/SKILL.md`, `skills/engineering/codebase-design/SKILL.md`, `skills/engineering/tdd/SKILL.md`
+- **Reason:** Short descriptions save some tokens.
+- **Upstream behavior:** Long descriptions.
+- **Local behavior:** Short descriptions.
+- **Sync checks:**
+  - Check if upstream modifies skill descriptions.
+- **Introduced after commit:** `5cf8b905541a6879ec725116b6a2b8dede6214dd`
 
 ## Sync checklist
 
