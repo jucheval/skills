@@ -1,6 +1,7 @@
 ---
 name: implement-spec
 description: "Implement the result of /to-spec and /to-tickets in code."
+argument-hint: "What spec should be implemented?"
 disable-model-invocation: true
 ---
 

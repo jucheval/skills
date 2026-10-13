@@ -14,6 +14,7 @@ This file documents intentional divergences from upstream.
 | P002 | several files | Modified | Replace "leading word" by "high-signal word" | Upstream comes with a better wording |
 | P003 | `.github/workflows/release.yml` | Modified | Skip release workflow on forks | Upstream adds fork guards |
 | P004 | several files | Modified | Shorten skill descriptions | Upstream modifies descriptions |
+| P005 | several files | Modified | Add argument hints | Upstream adds argument hints |
 
 ## Patch details
 
@@ -56,6 +57,16 @@ This file documents intentional divergences from upstream.
 - **Sync checks:**
   - Check if upstream modifies skill descriptions.
 - **Introduced after commit:** `5cf8b905541a6879ec725116b6a2b8dede6214dd`
+
+### P005: Add argument hints
+
+- **Files:** `skills/engineering/implement/SKILL.md`, `skills/engineering/implement-spec/SKILL.md`, `skills/productivity/to-questionnaire/SKILL.md`
+- **Reason:** Argument hints improve UX by providing guidance.
+- **Upstream behavior:** No argument hints.
+- **Local behavior:** Short argument hints.
+- **Sync checks:**
+  - Check if upstream adds argument hints.
+- **Introduced after commit:** `9fe8b6d82a1a62d95ec2a041d146e1a74ac3e124`
 
 ## Sync checklist
 
