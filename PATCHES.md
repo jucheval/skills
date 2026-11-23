@@ -15,6 +15,7 @@ This file documents intentional divergences from upstream.
 | P003 | `.github/workflows/release.yml` | Modified | Skip release workflow on forks | Upstream adds fork guards |
 | P004 | several files | Modified | Shorten skill descriptions | Upstream modifies descriptions |
 | P005 | several files | Modified | Add argument hints | Upstream adds argument hints |
+| P005 | `skills\engineering\ask-before\SKILL.md` | Added | Ask questions before implementation | Upstream updates `/grilling` |
 
 ## Patch details
 
@@ -67,6 +68,16 @@ This file documents intentional divergences from upstream.
 - **Sync checks:**
   - Check if upstream adds argument hints.
 - **Introduced after commit:** `9fe8b6d82a1a62d95ec2a041d146e1a74ac3e124`
+
+### P006: New skill `ask-before`
+
+- **Files:** `skills\engineering\ask-before\SKILL.md`
+- **Reason:** Ask questions before implementing a task
+- **Upstream behavior:** Not applicable
+- **Local behavior:** New skill `ask-before` added.
+- **Sync checks:**
+  - Check if upstream updates `/grilling` (the skill that inspired this one) and whether the new skill is still relevant.
+- **Introduced after commit:** `91e00fddfc40d97f902c781b0d88eeae3e123b3e`
 
 ## Sync checklist
 
