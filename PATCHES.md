@@ -16,6 +16,7 @@ This file documents intentional divergences from upstream.
 | P004 | several files | Modified | Shorten skill descriptions | Upstream modifies descriptions |
 | P005 | several files | Modified | Add argument hints | Upstream adds argument hints |
 | P005 | `skills\engineering\ask-before\SKILL.md` | Added | Ask questions before implementation | Upstream updates `/grilling` |
+| P007 | lean v1 workflow skills and docs | Added/Modified | Add an explicit lean v1 workflow | Check upstream for equivalent skills and preserve the explicit opt-in route |
 
 ## Patch details
 
@@ -78,6 +79,17 @@ This file documents intentional divergences from upstream.
 - **Sync checks:**
   - Check if upstream updates `/grilling` (the skill that inspired this one) and whether the new skill is still relevant.
 - **Introduced after commit:** `91e00fddfc40d97f902c781b0d88eeae3e123b3e`
+
+### P007: Add an explicit lean workflow
+
+- **Files:** `skills\engineering\ask-matt\SKILL.md`, `skills\engineering\implement-lean\SKILL.md`, `skills\engineering\lean-code\SKILL.md`, `skills\engineering\to-spec-lean\SKILL.md`, `skills\productivity\grill-lean\SKILL.md`
+- **Reason:** Provide a deliberate path for lean v1 work that trusts documented inputs and avoids speculative hardening without reducing correctness.
+- **Upstream behavior:** No lean v1-specific workflow.
+- **Local behavior:** Adds `grill-lean` → `to-spec-lean` → `to-tickets` → `implement-lean`, supported by the shared `lean-code` discipline. Keeps the regular workflow as the default.
+- **Sync checks:**
+  - Check for upstream equivalents and reconcile their behavior with the lean v1 principles.
+  - Keep the lean path explicit and the standard flow unchanged as the default.
+- **Introduced after commit:** `31869edf9cc6aa8b308dbed454baa652619f78ae`
 
 ## Sync checklist
 

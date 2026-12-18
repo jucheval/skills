@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill Lean"
+  short_description: "Sharpen a lean v1 plan"
+policy:
+  allow_implicit_invocation: false

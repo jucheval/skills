@@ -1,0 +1,5 @@
+interface:
+  display_name: "To Spec Lean"
+  short_description: "Write a concise lean v1 spec"
+policy:
+  allow_implicit_invocation: false

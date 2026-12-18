@@ -1,0 +1,5 @@
+interface:
+  display_name: "Implement Lean"
+  short_description: "Build lean v1 work directly"
+policy:
+  allow_implicit_invocation: false
